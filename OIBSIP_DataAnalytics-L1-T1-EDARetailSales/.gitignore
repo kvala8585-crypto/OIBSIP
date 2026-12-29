@@ -1,0 +1,39 @@
+# Python Cache Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code Settings
+.vscode/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.log
+*.tmp
+*.bak
+
+# Environment Variables and Secrets
+.env
+.env.*
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+
+# Test and Coverage Files
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,31 @@
+,Data Type,Missing Values,Missing Percentage,Unique Values
+Order ID,string,0,0.0,1000
+Order Date,datetime64[us],0,0.0,545
+Ship Date,datetime64[us],0,0.0,545
+Customer ID,string,0,0.0,599
+Customer Name,string,0,0.0,989
+Customer Segment,string,0,0.0,3
+Product ID,string,0,0.0,955
+Product Name,string,0,0.0,20
+Category,string,0,0.0,4
+Region,string,0,0.0,4
+State,string,0,0.0,50
+City,string,0,0.0,955
+Quantity,int64,0,0.0,10
+Unit Price,int64,0,0.0,901
+Discount (%),int64,0,0.0,5
+Sales Amount,float64,0,0.0,991
+Cost Price,float64,0,0.0,1000
+Profit,float64,0,0.0,998
+Payment Mode,string,0,0.0,4
+Delivery Status,string,0,0.0,4
+Supplier Name,string,0,0.0,976
+Supplier Email,string,0,0.0,1000
+Stock Left,int64,0,0.0,51
+Auto Reorder,string,0,0.0,2
+Reorder Quantity,int64,0,0.0,32
+Year,int32,0,0.0,3
+Month,int32,0,0.0,12
+Month Name,str,0,0.0,12
+Year-Month,string,0,0.0,25
+Quarter,string,0,0.0,9
