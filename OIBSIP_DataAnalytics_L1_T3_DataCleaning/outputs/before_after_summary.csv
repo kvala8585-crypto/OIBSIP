@@ -1,0 +1,5 @@
+Metric,Before Cleaning,After Cleaning
+Row count,4394,4360
+Duplicate count,34,0
+Total missing cells,23396,11994
+Column count,9,13

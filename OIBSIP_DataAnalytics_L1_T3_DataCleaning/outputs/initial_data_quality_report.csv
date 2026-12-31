@@ -1,0 +1,10 @@
+,data_type,non_null_count,null_count,null_percentage,unique_values
+goods-title-link--jump,object,38,4356,99.14,38
+goods-title-link--jump href,object,38,4356,99.14,38
+rank-title,object,747,3647,83.0,20
+rank-sub,object,747,3647,83.0,217
+color-count,float64,1138,3256,74.1,18
+discount,object,1525,2869,65.29,79
+selling_proposition,object,3167,1227,27.92,96
+goods-title-link,object,4356,38,0.86,4029
+price,object,4394,0,0.0,666

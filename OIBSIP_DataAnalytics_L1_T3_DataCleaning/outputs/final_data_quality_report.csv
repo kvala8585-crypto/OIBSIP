@@ -1,0 +1,14 @@
+,data_type,non_null_count,null_count,null_percentage,unique_values
+product_title,string,4360,0,0.0,4063
+product_url,string,38,4322,99.13,38
+price_usd,float64,4360,0,0.0,666
+discount_pct,float64,1512,2848,65.32,79
+rank_number,Int64,743,3617,82.96,10
+rank_title,string,4360,0,0.0,21
+rank_category,string,4360,0,0.0,218
+recent_sales_min,Int64,3153,1207,27.68,28
+selling_proposition,string,4360,0,0.0,97
+color_count,Int64,4360,0,0.0,18
+color_count_was_missing,bool,4360,0,0.0,2
+price_usd_outlier_iqr,boolean,4360,0,0.0,2
+color_count_outlier_iqr,boolean,4360,0,0.0,2
